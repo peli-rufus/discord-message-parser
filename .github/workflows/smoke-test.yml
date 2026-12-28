@@ -1,0 +1,21 @@
+name: PowerShell smoke test
+on:
+  push:
+    paths:
+      - 'Format-DiscordMessages.ps1'
+      - 'tests/**'
+      - 'examples/**'
+      - '.github/workflows/smoke-test.yml'
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke-test:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run offline synthetic fixture
+        shell: pwsh
+        run: ./tests/SmokeTest.ps1
