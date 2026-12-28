@@ -1,0 +1,17 @@
+[
+  {
+    "id": "1003", "channel_id": "2001", "timestamp": "2026-01-01T11:02:30.123+01:00",
+    "edited_timestamp": "2026-01-01T10:03:00Z", "author": {"id": "3001", "username": "analyst", "global_name": "Example Analyst"},
+    "content": "Thanks. I will review the details.", "pinned": false
+  },
+  {
+    "id": "1002", "channel_id": "2001", "timestamp": "2026-01-01T10:01:00Z",
+    "edited_timestamp": null, "author": {"id": "3002", "username": "example_recruiter", "global_name": null},
+    "content": "The role is remote. Here is the role description.", "pinned": false
+  },
+  {
+    "id": "1001", "channel_id": "2001", "timestamp": "2026-01-01T10:00:00Z",
+    "edited_timestamp": null, "author": {"id": "3001", "username": "analyst", "global_name": "Example Analyst"},
+    "content": "Hello! Can you share more details?", "pinned": false
+  }
+]
