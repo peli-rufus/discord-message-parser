@@ -1,0 +1,18 @@
+# Case artifacts and generated output (synthetic fixture is intentional)
+*.json
+!examples/messages.synthetic.json
+*.csv
+*.txt
+*.log
+*.zip
+*.evtx
+*.dmp
+*.vmem
+*.raw
+*.bin
+*.db
+*.sqlite*
+.env
+evidence/
+output/
+cases/
